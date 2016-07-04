@@ -9,7 +9,7 @@ Manually create a database named `mobilot` (MySQL).
 
 ### Install dependencies
 
-- **Mac OS X**: `sudo sh setup.sh`
+- **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
 - **Windows**: `setup.bat` (_run as administrator_)
 
 This might take a while; the following steps are executed:
