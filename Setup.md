@@ -1,4 +1,3 @@
-## Setup
 
 To get Mobilot running locally on your machine, do the following:
 
