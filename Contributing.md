@@ -1,5 +1,3 @@
-## Contributing
-
 ### Commits
 
 Please add a short, concise commit message describing **what the commit does**, following this example:
