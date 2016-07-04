@@ -17,8 +17,14 @@ This might take a while; the following steps are executed:
 - Asks whether the database has already been created, if yes:
 - Executes `composer install`
 - Creates `cache`, `logs`, `meta`, `sessions`, `views` directories in `app/storage/`
+- Tries making current user the owner of `app/storage`
 - Creates `public/upload` directory
 - Executes `php artisan migrate`
+
+**IMPORTANT**: You might need to manually change the owner of `app/storage` (_use `sudo` if necessary_):
+```php
+chown -R $USER app/storage/
+```
 
 
 ### Config database
@@ -27,4 +33,4 @@ Copy `setup/database.php` to `app/config/` (for MAMP, XAMPP) or `app/config/loca
 
 Laravel requires to specify the `unix_socket` for some local environments such as MAMP:
 ```php
-  'unix_socket' => '/Applications/MAMP/tmp/mysql/mysql.sock'
+'unix_socket' => '/Applications/MAMP/tmp/mysql/mysql.sock'
