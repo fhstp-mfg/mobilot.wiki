@@ -22,6 +22,8 @@ This might take a while; the following steps are executed:
 - Executes `php artisan migrate`
 
 **IMPORTANT**: You might need to manually change the owner of `app/storage` (_use `sudo` if necessary_):
+
+**Mac OS X**:
 ```php
 chown -R $USER app/storage/
 ```
