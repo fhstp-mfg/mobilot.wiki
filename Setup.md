@@ -4,7 +4,9 @@ To get Mobilot running locally on your machine, do the following:
 
 ### Create database
 
-Manually create a database named `mobilot` (MySQL).
+Manually create a database named `mobilot`.
+
+**NOTE**: Currently only tested w/ MySQL databases. 
 
 
 ### Install dependencies
@@ -32,10 +34,9 @@ chown -R $USER app/storage/
 ```
 
 
-### Config database
-
-Copy `setup/database.php` to `app/config/` (for MAMP, XAMPP) or `app/config/local/` (for Homestead) and configure accordingly.
+### Database config
 
 Laravel requires to specify the `unix_socket` for some local environments such as MAMP:
 ```php
 'unix_socket' => '/Applications/MAMP/tmp/mysql/mysql.sock'
+```
