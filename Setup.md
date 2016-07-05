@@ -11,9 +11,9 @@ Manually create a database named `mobilot`.
 
 ### Install dependencies
 
-**Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
+- **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
 
-**Windows**: `setup.bat` (_run as administrator_)
+- **Windows**: `setup.bat` (_run as administrator_)
 
 This setup will guide you through the process of installing Mobilot on your machine:
 
