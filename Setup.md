@@ -14,7 +14,9 @@ Manually create a database named `mobilot` (MySQL).
 
 This might take a while; the following steps are executed:
 
-- Asks whether the database has already been created, if yes:
+- Asks whether the database has already been created (Y/n), if yes:
+- Asks what kind of environment you are using (H̲omestead/M̲AMP/X̲AMPP):
+  - ...
 - Executes `composer install`
 - Creates `cache`, `logs`, `meta`, `sessions`, `views` directories in `app/storage/`
 - Tries making current user the owner of `app/storage`
