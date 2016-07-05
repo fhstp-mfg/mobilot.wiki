@@ -12,15 +12,16 @@ Manually create a database named `mobilot` (MySQL).
 - **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
 - **Windows**: `setup.bat` (_run as administrator_)
 
-This might take a while; the following steps are executed:
+This setup will guide you through the process of installing Mobilot on your machine:
 
 - Asks whether the database has already been created (Y/n), if yes:
-- Asks what kind of environment you are using (H̲omestead/M̲AMP/X̲AMPP):
-  - ...
+- Attempts to create `cache`, `logs`, `meta`, `sessions`, `views` directories in `app/storage/`
+- Attempts to create `public/upload` directory
 - Executes `composer install`
-- Creates `cache`, `logs`, `meta`, `sessions`, `views` directories in `app/storage/`
-- Tries making current user the owner of `app/storage`
-- Creates `public/upload` directory
+- Asks what kind of environment you are using (H̲omestead/M̲AMP/X̲AMPP):
+  - H̲omestead: Copies `setup/database.php` to `app/config/local/database.php`
+  - M̲AMP/X̲AMPP: Copies `setup/database.php` to `app/config/database.php`
+- **IMPORTANT**: Manually configure "app/config/database.php" before continuing. Press `ENTER when you are done.
 - Executes `php artisan migrate`
 
 **IMPORTANT**: You might need to manually change the owner of `app/storage` (_use `sudo` if necessary_):
