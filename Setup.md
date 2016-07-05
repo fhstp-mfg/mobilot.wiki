@@ -23,8 +23,10 @@ This setup will guide you through the process of installing Mobilot on your mach
 - Asks what kind of environment you are using (H̲omestead/M̲AMP/X̲AMPP):
   - H̲omestead: Copies `setup/database.php` to `app/config/local/database.php`
   - M̲AMP/X̲AMPP: Copies `setup/database.php` to `app/config/database.php`
-- **IMPORTANT**: Manually configure "app/config/database.php" before continuing. The [Database config](https://github.com/fhstp-mfg/mobilot/wiki/Setup/_edit#database-config) section gives you extra help on some edge cases. Press `ENTER` when you are done.
-- Executes `php artisan migrate`
+- **IMPORTANT**: Manually configure `app/config/database.php` before continuing. The [Database config](https://github.com/fhstp-mfg/mobilot/wiki/Setup/_edit#database-config) section gives you extra help on some edge cases. Press `ENTER` when you are done.
+- Executes `php artisan migrate` (_requires confirmation_)
+- Asks whether you like to serve Mobilot out now (Y/n), if yes:
+- Executes `php artisan serve`
 
 **IMPORTANT**: You might need to manually change the owner of `app/storage` (_use `sudo` if necessary_):
 
