@@ -28,9 +28,9 @@ This setup will guide you through the process of installing Mobilot on your mach
 - Asks whether you like to serve Mobilot out now (Y/n), if yes:
 - Executes `php artisan serve`
 
-**IMPORTANT**: You might need to manually change the owner of `app/storage` (_use `sudo` if necessary_):
+**IMPORTANT**: You might need to manually change the owner of `app/storage`:
 
-**Mac OS X**:
+**Mac OS X**: (_use `sudo` if necessary_)
 ```php
 chown -R $USER app/storage/
 ```
