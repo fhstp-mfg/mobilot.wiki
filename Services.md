@@ -18,5 +18,3 @@ var activity = {
   }
 }
 ```
-
-- [ ] Move this description to docs.
