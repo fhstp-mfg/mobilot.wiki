@@ -1,5 +1,5 @@
 # Build
-## iOS build
+## iOS
 In order to build the project for iOS, you have to run the following `python` script in your Terminal:
 ```sh
 py cordova_prepare_ios.py
