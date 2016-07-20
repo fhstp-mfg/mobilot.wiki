@@ -1,9 +1,10 @@
 # Build
 ## iOS
-In order to build the project for iOS, you have to run the following `python` script in your Terminal:
+In order to build the project for iOS, you have to run the following `python` script:
 ```sh
 py cordova_prepare_ios.py
 ```
+**Note**: Tested w/ `Python 2.7.9`
 
 The script does the following:
 
@@ -13,4 +14,4 @@ The script does the following:
 4. Copies `cordova/platforms/ios/platform_www/cordova.js` to `cordova/platforms/ios/www`
 5. Copies `cordova/platforms/ios/platform_www/cordova_plugins.js` to `cordova/platforms/ios/www`
 
-**NOTE: This may change in the future !**
+**Note: This may change in the future !**
