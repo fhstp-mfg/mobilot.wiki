@@ -26,4 +26,8 @@ python cordova_prepare_android.py
 ```
 **Note**: Tested w/ `Python 2.7.12`
 
+
 The script copies all necessary files into `cordova/www` and not into the `platforms` folder. The files need to be located there as the default `index.html` and `.js` files are replaced with the content of this folder, upon building the platform.
+
+After the script completed, the following steps must be made in order to build the final **.apk** (NOTE: `Windows` used for building):
+1. Navigate to the project folder of the whole project, in the command line. In this case `mobilot` and there to `cordova/plattforms/android`. 
