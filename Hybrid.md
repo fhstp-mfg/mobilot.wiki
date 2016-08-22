@@ -34,3 +34,4 @@ After the script completed, the following steps must be made in order to build t
 > _NOTE: **Windows** used for building_
 
 1. Navigate to the project folder of the whole project, in the command line. In this case `mobilot` and there to `cordova/plattforms/android`. 
+2. In this folder execute the following command `cordova build --release android`. This will create an unsigned .apk file.
