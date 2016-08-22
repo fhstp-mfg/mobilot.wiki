@@ -25,3 +25,5 @@ In order to build the project for **Android**, the following `python` script has
 python cordova_prepare_android.py
 ```
 **Note**: Tested w/ `Python 2.7.12`
+
+The script copies all necessary files into `cordova/www` and not into the `platforms` folder. The files need to be located there as the default `index.html` and `.js` files are replaced with the content of this folder, upon building the platform.
