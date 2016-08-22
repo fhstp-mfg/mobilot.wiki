@@ -15,3 +15,5 @@ The script does the following:
 5. Copies `cordova/platforms/ios/platform_www/cordova_plugins.js` to `cordova/platforms/ios/www`
 
 **Note: This may change in the future !**
+
+##ANDROID
