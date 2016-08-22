@@ -35,3 +35,5 @@ After the script completed, the following steps must be made in order to build t
 
 1. Navigate to the project folder of the whole project, in the command line. In this case `mobilot` and there to `cordova/plattforms/android`. 
 2. In this folder execute the following command `cordova build --release android`. This will create an unsigned .apk file.
+3. Take the .apk file and place it at the same spot where the `Mobilot.keystore` is located. (The password is **“mobilot”** and the alias **“Mobilot”**).
+4. Change the location of the command line to the place with the .apk and .keystore. There execute the following command `jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore Mobilot.keystore android-release-unsigned.apk Mobilot`.
