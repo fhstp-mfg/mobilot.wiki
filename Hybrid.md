@@ -16,6 +16,9 @@ The script does the following:
 
 **Note: This may change in the future !**
 
+***
+
+
 ##ANDROID
 In order to build the project for **Android**, the following `python` script has to be executed:
 ```sh
