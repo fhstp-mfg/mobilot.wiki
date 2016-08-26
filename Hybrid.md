@@ -2,7 +2,7 @@
 ## iOS
 In order to build the project for iOS, you have to run the following `python` script:
 ```sh
-py cordova_prepare_ios.py
+python cordova_prepare_ios.py
 ```
 **Note**: Tested w/ `Python 2.7.9`
 
