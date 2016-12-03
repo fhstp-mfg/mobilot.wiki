@@ -19,5 +19,5 @@ Multiple improvements
 
 **Notes**:
 - If there are no related issues, leave the issue reference part out.
-- If there are more related issues, reference these one by one, separated by a `,`.
+- If there are more related issues, reference these one by one, separated by a `,`
 - Close issues by writing e.g. `close #1` in the commit message.
