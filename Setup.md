@@ -11,6 +11,9 @@ Manually create a database named `mobilot`.
 
 ### Install dependencies
 
+**Requirements**:
+- Bower: `npm install bower -g`
+
 - **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
 - **Windows**: `setup.bat` (_run as administrator_)
 
