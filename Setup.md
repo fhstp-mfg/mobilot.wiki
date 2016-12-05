@@ -15,7 +15,6 @@ Manually create a database named `mobilot`.
 * Node and NPM
   * We recommend using `nvm` for managing your `node` versions on macOS. This guide might help: http://mfg.fhstp.ac.at/development/webdevelopment/nvm/
 * Bower: `npm install bower -g`
-  * When asked, always choose the later module versions required by Mobilot.
 
 ### Start setup
 * **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
@@ -32,6 +31,9 @@ This setup will guide you through the process of installing Mobilot on your mach
   * **MAMP/XAMPP**: Copies `setup/database.php` to `app/config/database.php`
 * **Important**: Manually configure `app/config/database.php` before continuing. Check out the [Database config](https://github.com/fhstp-mfg/mobilot/wiki/Setup#database-config) section for extra information on some edge cases. Press `ENTER` when you are done.
 * Executes `php artisan migrate` (_requires confirmation_)
+* Installs `npm` modules 
+* Installs `bower` modules 
+  * When asked, always choose the later module versions required by Mobilot.
 * Asks whether you like to serve Mobilot out now (Y/n), if yes:
 * Executes `php artisan serve`
 
