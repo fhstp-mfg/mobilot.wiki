@@ -2,20 +2,20 @@
 To get Mobilot running locally on your machine, do the following:
 
 
-### Create database
+## Create database
 
 Manually create a database named `mobilot`.
 
 **NOTE**: Currently only tested w/ MySQL databases. 
 
 
-### Install dependencies
+## Install dependencies
 
-**Requirements**:
+### Requirements
 - Bower: `npm install bower -g` 
   - When asked, always choose the later module versions required by Mobilot.
 
-**Start setup**:
+### Start setup
 - **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
 - **Windows**: `setup.bat` (_run as administrator_)
 
@@ -33,15 +33,18 @@ This setup will guide you through the process of installing Mobilot on your mach
 - Asks whether you like to serve Mobilot out now (Y/n), if yes:
 - Executes `php artisan serve`
 
-**IMPORTANT**: You might need to manually change the owner of `app/storage`:
+## Permissions
+**IMPORTANT** You might need to manually change the owner of `app/storage`:
 
-**Mac OS X**: (_use `sudo` if necessary_)
+### macOS 
+(_use `sudo` if necessary_)
+
 ```php
 chown -R $USER app/storage/
 ```
 
 
-### Database config
+## Database config
 
 Laravel requires to specify the `unix_socket` for some local environments such as MAMP:
 ```php
