@@ -13,6 +13,7 @@ http://mfg.fhstp.ac.at/development/webdevelopment/nvm/
 https://bower.io/
 
 Install:
+
 `npm install bower -g`
 
 ### Composer
