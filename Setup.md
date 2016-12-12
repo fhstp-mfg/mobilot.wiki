@@ -1,6 +1,17 @@
 
 To get Mobilot running locally on your machine, do the following:
 
+## Requirements
+* Node and NPM
+  * We recommend using `nvm` for managing your `node` versions on macOS. This guide might help: http://mfg.fhstp.ac.at/development/webdevelopment/nvm/
+* Bower – https://bower.io/
+  * `npm install bower -g`
+* Composer – https://getcomposer.org/
+  * Follow the [Getting started](https://getcomposer.org/doc/00-intro.md) guide
+* Laravel 4.2 [Server Requirements](https://laravel.com/docs/4.2#server-requirements)
+  * PHP >= 5.4
+  * MCrypt PHP Extension
+* Python 2.7 – https://www.python.org/downloads/
 
 ## Create database
 
@@ -10,11 +21,6 @@ Manually create a database named `mobilot`.
 
 
 ## Install dependencies
-
-### Requirements
-* Node and NPM
-  * We recommend using `nvm` for managing your `node` versions on macOS. This guide might help: http://mfg.fhstp.ac.at/development/webdevelopment/nvm/
-* Bower: `npm install bower -g`
 
 ### Start setup
 * **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
