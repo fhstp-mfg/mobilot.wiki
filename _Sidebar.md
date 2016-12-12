@@ -1,0 +1,5 @@
+* [Setup](https://github.com/fhstp-mfg/mobilot/wiki/setup)
+  * [Requirements](https://github.com/fhstp-mfg/mobilot/wiki/requirements)
+  * [Create database](https://github.com/fhstp-mfg/mobilot/wiki/create-database)
+  * [Install dependencies](https://github.com/fhstp-mfg/mobilot/wiki/install-dependencies)
+  * [Create builds](https://github.com/fhstp-mfg/mobilot/wiki/create-builds)
