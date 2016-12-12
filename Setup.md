@@ -2,29 +2,48 @@
 To get Mobilot running locally on your machine, do the following:
 
 ## Requirements
-* Node and NPM
-  * We recommend using `nvm` for managing your `node` versions on macOS. This guide might help: http://mfg.fhstp.ac.at/development/webdevelopment/nvm/
-* Bower – https://bower.io/
-  * `npm install bower -g`
-* Composer – https://getcomposer.org/
-  * Follow the [Getting started](https://getcomposer.org/doc/00-intro.md) guide
-* Laravel 4.2 [Server Requirements](https://laravel.com/docs/4.2#server-requirements)
+
+### Node and NPM
+**macOS** We recommend using `nvm` for managing your `node` versions.
+
+The following guide might help: 
+http://mfg.fhstp.ac.at/development/webdevelopment/nvm/
+
+###Bower
+https://bower.io/
+
+Install:
+`npm install bower -g`
+
+### Composer
+https://getcomposer.org/
+
+To install Composer on your machine, follow guide of the official site:
+https://getcomposer.org/doc/00-intro.md
+
+**Note: We recommend installing composer globally.
+
+### Server Requirements
+
+Check out the minimal requirements for **Laravel 4.2** on the official site:
+https://laravel.com/docs/4.2#server-requirements
   * PHP >= 5.4
   * MCrypt PHP Extension
-* Python 2.7 – https://www.python.org/downloads/
+* Python 2.7
+https://www.python.org/downloads/
 
 ## Create database
 
 Manually create a database named `mobilot`.
 
-**NOTE**: Currently only tested w/ MySQL databases. 
+**Note**: Currently tested with MySQL databases only.
 
 
 ## Install dependencies
 
 ### Start setup
-* **Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
-* **Windows**: `setup.bat` (_run as administrator_)
+**Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
+**Windows**: `setup.bat` (_run as administrator_)
 
 This setup will guide you through the process of installing Mobilot on your machine:
 
