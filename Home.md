@@ -2,7 +2,7 @@ Welcome to the Mobilot wiki!
 
 ### Overview
 
-**Setup**
+**[Setup](https://github.com/fhstp-mfg/mobilot/wiki/setup)**
 
 1. [Requirements](https://github.com/fhstp-mfg/mobilot/wiki/requirements)
 2. [Create Database](https://github.com/fhstp-mfg/mobilot/wiki/create-database)
