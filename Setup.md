@@ -23,9 +23,9 @@ npm install bower -g
 ### Gulp CLI
 [Gulp CLI "Getting Started" guide](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md)
 
-**IMPORTANT**: If you have previously installed a version of gulp globally, please run `npm rm --global gulp` to make sure your old version doesn't collide with `gulp-cli`.
+> If you have previously installed a version of gulp globally, please run `npm rm --global gulp` to make sure your old version doesn't collide with `gulp-cli`.
 
-We recomment instaling `gulp-cli` as a global node module.
+We recommend instaling `gulp-cli` as a global node module.
 ```
 npm install gulp-cli -g
 ```
@@ -58,7 +58,7 @@ Manually create a database named `mobilot`.
 ## Install dependencies
 
 ### Start setup
-**Mac OS X**: `sh setup.sh` (_use `sudo` if necessary_)
+**macOS**: `sh setup.sh` (_use `sudo` if necessary_)
 **Windows**: `setup.bat` (_run as administrator_)
 
 This setup will guide you through the process of installing Mobilot on your machine:
