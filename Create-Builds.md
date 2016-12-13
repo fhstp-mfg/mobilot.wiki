@@ -27,3 +27,13 @@ sh build_ios.sh
 ```
 
 Then, as usual, deploy the app to a connected device or the simulator with Xcode.
+
+### Android
+To build an android apk or deploy it directly to a plugged device run the following from `/`:
+
+```
+build_android.bat
+```
+
+* If a device is plugged in, the app will be build and started on the smartphone. In order to check if a device is found, type `adb devices`, which will list all connected devices.
+* If no device is connected, the emulator of the android SDK will be launched.
