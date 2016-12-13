@@ -43,7 +43,7 @@ build_android.bat
 * If no device is connected, the emulator of the android SDK will be launched.
 
 **Detail:**
-The python script which is executed was tested with w/ `Python 2.7.12` and copies all necessary files to the cordova folder. Then the `cordova build android --release` command is performed, which creates an unsigned `.apk` file of the application.
+The python script which is executed was tested w/ `Python 2.7.12` and copies all necessary files to the cordova folder. Then the `cordova build android --release` command is performed, which creates an unsigned `.apk` file of the application.
 
 After the script completed, the following steps must be made in order to build the final **.apk**:
 
