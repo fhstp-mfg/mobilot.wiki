@@ -1,5 +1,5 @@
 ## Start setup
-**macOS**: `sh setup.sh` (_use `sudo` if necessary_)
+**macOS**: `sh setup.sh` (_use `sudo` if necessary_)                                       
 **Windows**: `setup.bat` (_run as administrator_)
 
 This setup will guide you through the process of installing Mobilot on your machine:
