@@ -19,3 +19,4 @@ This setup will guide you through the process of installing Mobilot on your mach
 * Creates development-ready build.
 * Asks whether you like to serve Mobilot out now (Y/n), if yes:
 * Executes `php artisan serve`
+
