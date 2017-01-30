@@ -1,0 +1,1 @@
+![Mobilor public directory codeflower](https://github.com/fhstp-mfg/mobilot/blob/develop/public/assets/img/mobilot-public-codeflower.png)
