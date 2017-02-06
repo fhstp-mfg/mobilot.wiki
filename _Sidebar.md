@@ -6,7 +6,7 @@
 4. [Important Notes](https://github.com/fhstp-mfg/mobilot/wiki/important-notes)
 5. [Create Builds](https://github.com/fhstp-mfg/mobilot/wiki/create-builds)
 
-**[Hybrid](https://github.com/fhstp-mfg/mobilot/wiki/hybrid)**
+**[Build App](https://github.com/fhstp-mfg/mobilot/wiki/build-app)**
 
 **[Services](https://github.com/fhstp-mfg/mobilot/wiki/services)**
 
