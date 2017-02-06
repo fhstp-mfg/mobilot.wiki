@@ -32,7 +32,7 @@ The python script does the following:
 ***
 
 
-##ANDROID
+## Android
 In order to build the project for **Android**, the following `python` script has to be executed:
 ```sh
 python cordova_prepare_android.py
