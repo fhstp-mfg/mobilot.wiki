@@ -1,12 +1,24 @@
 # Build
 ## iOS
-In order to build the project for iOS, you have to run the following `python` script:
+In order to build the project for iOS, you have to run the following script:
 ```sh
-python cordova_prepare_ios.py
+sh build_ios.sh
+```
+
+This will do a few things for you:
+1. Run production build gulp task: `gulp build`
+2. Copy files for Cordova iOS: `python cordova_prepare_ios.py`
+3. Create iOS build: `cordova build ios`
+4. Open Xcode so that you may press **Play**
+
+### Prepare iOS
+
+```sh
+python cordova_prepare_ios.py;
 ```
 **Note**: Tested w/ `Python 2.7.9`
 
-The script does the following:
+The python script does the following:
 
 1. Empties the `cordova/platforms/ios/www` folder
 2. Copies necessary files from `public` to `cordova/platforms/ios/www` and ignores redundant files and folders
