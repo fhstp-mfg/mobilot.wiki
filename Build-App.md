@@ -1,11 +1,12 @@
 # Build
 ## iOS
-In order to build the project for iOS, you have to run the following script:
+In order to build the project for iOS, you only have to run the following script:
 ```sh
 sh build_ios.sh
 ```
 
 This will do a few things for you:
+
 1. Run production build gulp task: `gulp build`
 2. Copy files for Cordova iOS: `python cordova_prepare_ios.py`
 3. Create iOS build: `cordova build ios`
